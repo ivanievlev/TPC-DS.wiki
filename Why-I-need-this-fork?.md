@@ -1,0 +1,2 @@
+- rename every query to contain the number of it after SELECT clause.
+- change partition counts
